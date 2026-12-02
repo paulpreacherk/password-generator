@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PassSpark - Password Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="#home" class="logo">⚡PassSpark</a>
+    <div>
+      <a href="#features">Features</a>
+      <a href="#tips">Tips</a>
+    </div>
+  </nav>
+
+  <header id="home">
+    <h1>Weak password? <span>Spark a stronger one.</span></h1>
+    <p>Create a random password in one click.</p>
+
+    <div class="card">
+      <div class="row">
+        <output id="password"></output>
+        <button id="copy">Copy</button>
+      </div>
+
+      <div class="row">
+        <span>Strength: <b id="strength"></b></span>
+        <button id="refresh">↻ Refresh</button>
+      </div>
+      <meter id="meter" min="0" max="100" low="50" high="70" optimum="100"></meter>
+
+      <label for="length">Length: <b id="size">12</b></label>
+      <div class="row">
+        <button id="minus" aria-label="Shorter">−</button>
+        <input type="range" id="length" min="4" max="32" value="12">
+        <button id="plus" aria-label="Longer">+</button>
+      </div>
+
+      <div class="options">
+        <label>Uppercase <input type="checkbox" id="upper" checked></label>
+        <label>Lowercase <input type="checkbox" id="lower" checked></label>
+        <label>Numbers <input type="checkbox" id="numbers" checked></label>
+        <label>Symbols <input type="checkbox" id="symbols" checked></label>
+      </div>
+      <p id="message" role="status"></p>
+    </div>
+  </header>
+
+  <section id="features">
+    <h2>Why PassSpark?</h2>
+    <div class="grid">
+      <article><h3>🔒 Private</h3><p>Passwords are made in your browser. This site doesn't send or save them.</p></article>
+      <article><h3>⚡ Fast</h3><p>Get a new password as soon as you change a setting.</p></article>
+      <article><h3>🎛️ Flexible</h3><p>You choose the length and the types of characters.</p></article>
+    </div>
+  </section>
+
+  <section id="tips">
+    <h2>Stay Safe Online</h2>
+    <div class="grid">
+      <article><h3>Go long</h3><p>Use at least 15 characters when a website allows it.</p></article>
+      <article><h3>Don't reuse</h3><p>Give every account its own password.</p></article>
+      <article><h3>Add a lock</h3><p>Use a password manager and turn on two-step verification.</p></article>
+    </div>
+  </section>
+
+  <footer>© 2026 PassSpark. Built with HTML, CSS and JavaScript.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
